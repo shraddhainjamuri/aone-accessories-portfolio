@@ -18,6 +18,24 @@ The project follows a modular architecture with separate frontend and backend ap
 
 [Visit AOne Accessories](https://aoneaccessories.in/)
 
+
+## Website Screenshots
+
+### Homepage
+
+![Homepage](./homepage%281%29.png)
+
+![Homepage - Additional View](./homepage%282%29.png)
+
+### Product Categories
+
+![Product Categories](./categories.png)
+
+### Shop and Product Listing
+
+![Shop Page](./shop.png)
+
+
 ## Key Features
 
 ### Customer Module
